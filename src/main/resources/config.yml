@@ -1,0 +1,24 @@
+# AmethysteAntiCheat - initial safe configuration
+# Stage 0.1 is observation-only. No packet is cancelled and no player is punished.
+mode: TEST
+
+logging:
+  packet-rate-summary: true
+  movement-samples: false
+  debug: false
+
+packet-rate:
+  enabled: true
+  # Alert threshold only; not a universal packet rejection limit.
+  warning-per-second: 180
+  critical-per-second: 300
+
+movement:
+  enabled: true
+  # Observation only in this milestone. Values are telemetry, not automatic bans.
+  collect-samples: true
+
+discord:
+  enabled: false
+  webhook-url: ""
+  minimum-alert-level: WARNING

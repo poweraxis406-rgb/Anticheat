@@ -1,0 +1,16 @@
+name: AmethysteAntiCheat
+version: 0.1.0-SNAPSHOT
+main: fr.amethyste.anticheat.AmethysteAntiCheat
+api-version: '1.21'
+depend: [packetevents]
+authors: [Amethyste]
+description: Multi-signal anti-cheat for Paper 1.21.11
+
+commands:
+  aac:
+    description: AmethysteAntiCheat administration
+    usage: /aac <status|reload>
+    permission: amethysteac.admin
+permissions:
+  amethysteac.admin:
+    default: op
